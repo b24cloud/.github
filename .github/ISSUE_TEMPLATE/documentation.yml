@@ -1,5 +1,5 @@
 name: Incidencia de documentación
-about: Reportar un problema de documentación o pedir una mejora
+description: Reportar un problema de documentación o pedir una mejora
 labels: ["documentation", "needs-triage"]
 body:
   - type: markdown
@@ -50,7 +50,7 @@ body:
     id: additional-context
     attributes:
       label: Contexto adicional
-      description: Añade cualquier contexto extra o capturas si ayudan.
+      description: Usa un ejemplo sintético o una captura con datos ficticios.
       placeholder: Información adicional...
     validations:
       required: false

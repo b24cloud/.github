@@ -1,5 +1,5 @@
 name: Tarea de implementación
-about: Proponer un cambio funcional, técnico o de automatización
+description: Proponer un cambio funcional, técnico o de automatización
 labels: ["enhancement", "feature-request", "needs-triage"]
 body:
   - type: markdown
