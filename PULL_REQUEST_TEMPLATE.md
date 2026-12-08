@@ -42,3 +42,7 @@ Closes #<!-- número del issue -->
 - [ ] No he incluidos secretos, credenciales, tokens, claves, datos personales, endpoints internos ni detalles de infraestructura; los ejemplos están redactados
 - [ ] La PR incluye `Closes #<número>` vinculado al issue
 - [ ] He revisado el diff completo antes de marcar como Ready for review
+- [ ] Dos auditores independientes del autor y entre sí han aprobado el último commit. Indico el SHA y, para cada auditor, su nombre, el modelo si usa IA y el enlace o referencia a su revisión.
+- [ ] He verificado cada criterio de aceptación de la especificación e indicado qué prueba o comprobación lo demuestra.
+- [ ] He actualizado la documentación afectada en este repositorio y en los relacionados. Enlazo los cambios externos o explico por qué la documentación sigue vigente.
+- [ ] El análisis de SonarQube / SonarQube Cloud del último commit muestra cero incidencias nuevas en el código de la PR. Enlazo el resultado o justifico N/A si el cambio queda fuera del análisis.
