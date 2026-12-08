@@ -45,4 +45,5 @@ Closes #<!-- número del issue -->
 - [ ] Dos auditores independientes del autor y entre sí han aprobado el último commit. Indico el SHA y, para cada auditor, su nombre, el modelo si usa IA y el enlace o referencia a su revisión.
 - [ ] He verificado cada criterio de aceptación de la especificación e indicado qué prueba o comprobación lo demuestra.
 - [ ] He actualizado la documentación afectada en este repositorio y en los relacionados. Enlazo los cambios externos o explico por qué la documentación sigue vigente.
-- [ ] El análisis de SonarQube / SonarQube Cloud del último commit muestra cero incidencias nuevas en el código de la PR. Enlazo el resultado o justifico N/A si el cambio queda fuera del análisis.
+- [ ] Si cambia la funcionalidad que utiliza el usuario, he actualizado los manuales de usuario funcionales afectados y enlazado las secciones modificadas.
+- [ ] El análisis de **SonarQube** del último commit muestra cero incidencias nuevas en el código de la PR. Enlazo el resultado o justifico N/A si el cambio queda fuera del análisis.
