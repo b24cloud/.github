@@ -1,5 +1,5 @@
 name: Reporte de bug
-about: Reportar un error encontrado al usar un proyecto de b24cloud
+description: Reportar un error encontrado al usar un proyecto de b24cloud
 labels: ["bug", "needs-triage"]
 body:
   - type: markdown
@@ -73,7 +73,7 @@ body:
     attributes:
       label: Logs relevantes
       description: Si aplica, añade logs o mensajes de error tras ocultar tokens, contraseñas, claves y datos personales.
-      placeholder: Pega aquí los logs relevantes, con los valores sensibles reemplazados...
+      placeholder: Ej. Error de validación en el registro de ejemplo 42.
     validations:
       required: false
 

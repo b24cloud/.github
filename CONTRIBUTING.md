@@ -109,7 +109,8 @@ Ejemplos:
 ## 🔍 Revisión de código
 
 Todos los PRs pasan por un proceso de revisión:
-- Un **miembro del equipo** revisará tu PR.
+- Completa la [plantilla de PR](PULL_REQUEST_TEMPLATE.md) con los resultados reales de la revisión dual, la especificación, la documentación, los manuales funcionales y SonarQube. Sustituye los valores de ejemplo en la matriz de validación. Para controles no aplicables, indica el motivo. Si una comprobación falla o está pendiente, registra ese estado.
+- En una PR pública, identifica las evidencias privadas mediante referencias sintéticas y conserva el informe completo en el canal autorizado. Comprueba que enlaces, nombres de repositorios y capturas sean aptos para publicación.
 - Si hay comentarios o cambios solicitados, debes actualizar tu PR.
 - Una vez aprobado, un mantenedor hará merge del PR.
 

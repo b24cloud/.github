@@ -8,7 +8,7 @@
 - **README_GUIDE.md** — Reglas de documentación (estructura, filosofía, checklist)
 - **AGENTS.md** — Instrucciones universales para agentes de desarrollo
 - **CONTRIBUTING.md** — Flujo de contribución
-- **Issue/PR Templates** — Plantillas estandarizadas
+- [Formularios de issues](.github/ISSUE_TEMPLATE/) y [plantilla de PR](PULL_REQUEST_TEMPLATE.md)
 - **Plantillas genéricas** — Recursos para crear y mantener repositorios y contribuciones
 
 ## Quick Start

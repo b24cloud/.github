@@ -1,5 +1,5 @@
 name: Incidencia de configuración
-about: Reportar un problema de configuración o pedir un cambio de configuración
+description: Reportar un problema de configuración o pedir un cambio de configuración
 labels: ["configuration", "needs-triage"]
 body:
   - type: markdown
@@ -22,8 +22,8 @@ body:
     id: configuracion-actual
     attributes:
       label: Configuración actual
-      description: Si aplica, pega la configuración actual sin incluir secretos ni credenciales.
-      placeholder: Pega aquí la configuración, usando valores de ejemplo...
+      description: Describe solo los campos relevantes con nombres y valores ficticios.
+      placeholder: "Ej. modo: prueba, reintentos: 2"
     validations:
       required: false
 
@@ -40,7 +40,7 @@ body:
     id: proyecto
     attributes:
       label: Proyecto
-      description: Proyecto al que afecta esta incidencia.
+      description: Indica el componente público afectado o usa un nombre ficticio.
       placeholder: Ej. API, dashboard, servicio de infraestructura...
     validations:
       required: true
